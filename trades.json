@@ -75,5 +75,16 @@
         "exit_time": "15:15",
         "exit_price": 25800.599609375,
         "result": "EOD EXIT \u23f0"
+    },
+    {
+        "type": "LONG",
+        "entry": 25909.849609375,
+        "sl": 25869.849609375,
+        "target": 26109.849609375,
+        "status": "OPEN",
+        "entry_time": "10:15",
+        "exit_time": null,
+        "exit_price": null,
+        "result": null
     }
 ]
