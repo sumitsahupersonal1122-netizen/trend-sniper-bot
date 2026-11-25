@@ -81,10 +81,10 @@
         "entry": 25909.849609375,
         "sl": 25869.849609375,
         "target": 26109.849609375,
-        "status": "OPEN",
+        "status": "CLOSED",
         "entry_time": "10:15",
-        "exit_time": null,
-        "exit_price": null,
-        "result": null
+        "exit_time": "15:15",
+        "exit_price": 25869.849609375,
+        "result": "STOP LOSS HIT \u274c"
     }
 ]
