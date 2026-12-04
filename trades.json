@@ -86,5 +86,16 @@
         "exit_time": "15:15",
         "exit_price": 25869.849609375,
         "result": "STOP LOSS HIT \u274c"
+    },
+    {
+        "type": "LONG",
+        "entry": 25771.94921875,
+        "sl": 25731.94921875,
+        "target": 25971.94921875,
+        "status": "OPEN",
+        "entry_time": "10:15",
+        "exit_time": null,
+        "exit_price": null,
+        "result": null
     }
 ]
